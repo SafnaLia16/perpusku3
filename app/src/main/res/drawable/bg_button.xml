@@ -1,0 +1,15 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <shape><solid android:color="@color/pk_btn_disabled"/><corners android:radius="14dp"/></shape>
+    </item>
+    <item>
+        <ripple android:color="#44FFFFFF">
+            <item>
+                <shape>
+                    <gradient android:angle="0" android:startColor="@color/pk_btn_start" android:endColor="@color/pk_btn_end"/>
+                    <corners android:radius="14dp"/>
+                </shape>
+            </item>
+        </ripple>
+    </item>
+</selector>

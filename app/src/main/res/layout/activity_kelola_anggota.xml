@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/pk_bg">
+    <include layout="@layout/view_header"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:padding="16dp">
+        <EditText android:id="@+id/etCari" style="@style/PkInput" android:layout_width="match_parent" android:layout_height="50dp"
+            android:background="@drawable/bg_search" android:drawableStart="@drawable/ic_search" android:hint="Cari anggota..."/>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="12dp">
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvAnggota" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false"/>
+            <TextView android:id="@+id/tvKosong" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="Belum ada data anggota" android:textColor="@color/pk_subtext" android:visibility="gone"/>
+            <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:visibility="gone"/>
+        </FrameLayout>
+    </LinearLayout>
+    <include layout="@layout/view_bottom_nav"/>
+</LinearLayout>

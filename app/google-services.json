@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "316580950161",
+    "project_id": "planning-with-ai-d9231",
+    "storage_bucket": "planning-with-ai-d9231.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316580950161:android:a807446c813a8faaf24f30",
+        "android_client_info": {
+          "package_name": "com.perpusku.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDD2l4Ca8jdwN0MFeW2MoS03x6rIu34zw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

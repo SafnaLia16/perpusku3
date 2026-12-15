@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/pk_bg">
+    <include layout="@layout/view_header"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <FrameLayout android:id="@+id/avatarBox" android:layout_width="116dp" android:layout_height="116dp" android:layout_gravity="center_horizontal" android:layout_marginTop="8dp"
+            android:clickable="true" android:focusable="true">
+            <ImageView android:id="@+id/ivAvatar" android:layout_width="108dp" android:layout_height="108dp" android:layout_gravity="center" android:background="@drawable/bg_circle"
+                android:contentDescription="Foto profil" android:padding="28dp" android:src="@drawable/ic_person"/>
+            <ImageView android:layout_width="36dp" android:layout_height="36dp" android:layout_gravity="bottom|end" android:background="@drawable/bg_badge"
+                android:contentDescription="Ubah foto" android:padding="8dp" android:src="@drawable/ic_camera"/>
+        </FrameLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" android:text="Ketuk untuk mengubah foto" android:textColor="@color/pk_hint" android:textSize="12sp"/>
+        <TextView android:id="@+id/tvNama" style="@style/PkTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:layout_marginTop="12dp" android:textSize="22sp"/>
+        <TextView android:id="@+id/tvUsername" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:layout_marginBottom="22dp" android:textColor="@color/pk_subtext"/>
+
+        <LinearLayout android:id="@+id/rowPassword" style="@style/ProfilRow">
+            <ImageView style="@style/ProfilRowIcon" android:src="@drawable/ic_lock"/>
+            <TextView style="@style/ProfilRowText" android:text="Ubah Password"/>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/rowTema" style="@style/ProfilRow">
+            <ImageView style="@style/ProfilRowIcon" android:src="@drawable/ic_palette"/>
+            <TextView style="@style/ProfilRowText" android:text="Tema Aplikasi"/>
+            <TextView android:id="@+id/tvTema" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="4dp" android:text="Terang" android:textColor="@color/pk_blue" android:textSize="14sp"/>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/rowNotif" style="@style/ProfilRow">
+            <ImageView style="@style/ProfilRowIcon" android:src="@drawable/ic_bell_blue"/>
+            <TextView style="@style/ProfilRowText" android:text="Notifikasi"/>
+            <androidx.appcompat.widget.SwitchCompat android:id="@+id/switchNotif" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/rowTentang" style="@style/ProfilRow">
+            <ImageView style="@style/ProfilRowIcon" android:src="@drawable/ic_info"/>
+            <TextView style="@style/ProfilRowText" android:text="Tentang Aplikasi"/>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/btnLogout" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="10dp"
+            android:background="@drawable/bg_logout" android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="horizontal">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_logout"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:text="Logout"
+                android:textColor="@color/pk_red" android:textSize="16sp" android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/view_bottom_nav"/>
+</LinearLayout>

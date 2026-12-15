@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_card" android:elevation="2dp" android:orientation="vertical" android:padding="12dp"
+    android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageView android:id="@+id/ivCover" android:layout_width="48dp" android:layout_height="64dp" android:background="@drawable/bg_cover" android:padding="12dp" android:src="@drawable/ic_book" android:tint="#FFFFFF"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="12dp" android:orientation="vertical">
+            <TextView android:id="@+id/tvJudul" style="@style/PkTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="15sp"/>
+            <TextView android:id="@+id/tvPeminjam" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/pk_blue" android:textSize="13sp" android:textStyle="bold" android:visibility="gone"/>
+            <TextView android:id="@+id/tvTanggal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/pk_subtext" android:textSize="13sp"/>
+            <TextView android:id="@+id/tvTempo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/pk_subtext" android:textSize="13sp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:background="@drawable/bg_chip" android:paddingHorizontal="12dp" android:paddingVertical="5dp" android:textColor="@color/pk_blue" android:textSize="12sp" android:textStyle="bold"/>
+    </LinearLayout>
+    <Button android:id="@+id/btnBayarDenda" android:layout_width="match_parent" android:layout_height="36dp"
+        android:layout_marginTop="8dp" android:background="@drawable/bg_button" android:text="Bayar Denda" android:textColor="#FFFFFF" android:textSize="12sp" android:visibility="gone"/>
+    <LinearLayout android:id="@+id/layoutAdminAction" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:orientation="horizontal" android:visibility="gone">
+        <Button android:id="@+id/btnTolak" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1"
+            android:layout_marginEnd="6dp" android:background="@drawable/bg_button_outline" android:text="Tolak" android:textColor="@color/st_red_fg" android:textSize="12sp"/>
+        <Button android:id="@+id/btnSetujui" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1"
+            android:layout_marginStart="6dp" android:background="@drawable/bg_button" android:text="Setujui" android:textColor="#FFFFFF" android:textSize="12sp"/>
+    </LinearLayout>
+</LinearLayout>

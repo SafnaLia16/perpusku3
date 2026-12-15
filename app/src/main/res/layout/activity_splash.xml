@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_auth" android:gravity="center" android:orientation="vertical">
+    <ImageView android:layout_width="120dp" android:layout_height="120dp" android:src="@drawable/ic_book"/>
+    <TextView style="@style/PkTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+        android:text="PerpusKu" android:textColor="@color/pk_blue" android:textSize="38sp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+        android:gravity="center" android:text="Sistem Informasi\nPerpustakaan" android:textColor="@color/pk_text" android:textSize="17sp"/>
+    <ProgressBar android:layout_width="44dp" android:layout_height="44dp" android:layout_marginTop="72dp"
+        android:indeterminateTint="@color/pk_blue"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+        android:text="Memuat aplikasi..." android:textColor="@color/pk_subtext" android:textSize="13sp"/>
+</LinearLayout>

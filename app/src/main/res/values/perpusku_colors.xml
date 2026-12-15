@@ -1,0 +1,53 @@
+<resources>
+    <!-- Warna utama -->
+    <color name="pk_blue">#1565D8</color>
+    <color name="pk_blue_dark">#0B49B0</color>
+    <color name="pk_green">#2E7D32</color>
+    <color name="pk_red">#D32F2F</color>
+    <color name="pk_gray">#8A94A6</color>
+
+    <!-- Permukaan & teks (berubah di mode gelap) -->
+    <color name="pk_bg">#EEF4FF</color>
+    <color name="pk_surface">#FFFFFF</color>
+    <color name="pk_header">#DCE8FF</color>
+    <color name="pk_text">#1B2A4E</color>
+    <color name="pk_subtext">#6B7A99</color>
+    <color name="pk_hint">#9AA7C2</color>
+    <color name="pk_stroke">#D5E2FA</color>
+    <color name="pk_card_stroke">#E3ECFC</color>
+    <color name="pk_search_stroke">#DDE8FB</color>
+    <color name="pk_avatar_ring">#BFD4F7</color>
+    <color name="pk_welcome">#F2F7FF</color>
+    <color name="pk_icon_bg">#E6F0FF</color>
+    <color name="pk_chip_bg">#DCE9FF</color>
+    <color name="pk_chip_green_bg">#DDF3E0</color>
+    <color name="pk_logout_bg">#FDE4E4</color>
+
+    <!-- Tombol -->
+    <color name="pk_btn_start">#1E6FE8</color>
+    <color name="pk_btn_end">#0B52C9</color>
+    <color name="pk_btn_disabled">#A9BCE0</color>
+
+    <!-- Header -->
+    <color name="pk_hdr_blue_start">#0B52C9</color>
+    <color name="pk_hdr_blue_end">#1E6FE8</color>
+    <color name="pk_hdr_light_start">#D3E3FF</color>
+    <color name="pk_hdr_light_end">#E6F0FF</color>
+
+    <!-- Latar gelombang (Splash/Login/Daftar) -->
+    <color name="pk_wave_bg">#FFFFFF</color>
+    <color name="pk_wave_1">#E4EEFF</color>
+    <color name="pk_wave_2">#EEF4FF</color>
+    <color name="pk_wave_3">#D6E5FF</color>
+    <color name="pk_wave_4">#C4DAFF</color>
+
+    <!-- Status peminjaman -->
+    <color name="st_green_bg">#DDF3E0</color>
+    <color name="st_green_fg">#2E7D32</color>
+    <color name="st_blue_bg">#DCE9FF</color>
+    <color name="st_blue_fg">#1565D8</color>
+    <color name="st_orange_bg">#FFF0D6</color>
+    <color name="st_orange_fg">#B26A00</color>
+    <color name="st_red_bg">#FDE4E4</color>
+    <color name="st_red_fg">#D32F2F</color>
+</resources>

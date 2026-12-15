@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/pk_bg">
+    <LinearLayout android:id="@+id/headerBar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/bg_header_blue" android:orientation="vertical" android:paddingHorizontal="16dp" android:paddingTop="12dp" android:paddingBottom="22dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:layout_width="30dp" android:layout_height="30dp" android:src="@drawable/ic_book" android:tint="#FFFFFF"/>
+            <TextView style="@style/PkTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp"
+                android:text="PerpusKu" android:textColor="#FFFFFF" android:textSize="21sp"/>
+            <FrameLayout android:layout_width="44dp" android:layout_height="44dp">
+                <ImageView android:id="@+id/ivBell" android:layout_width="44dp" android:layout_height="44dp" android:padding="10dp"
+                    android:background="@drawable/bg_ripple_circle" android:contentDescription="Notifikasi" android:src="@drawable/ic_bell"/>
+                <View android:id="@+id/vBadge" android:layout_width="10dp" android:layout_height="10dp" android:layout_gravity="top|end"
+                    android:layout_marginTop="8dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_circle"
+                    android:backgroundTint="@color/st_red_fg" android:visibility="gone"/>
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:background="@drawable/bg_welcome"
+            android:elevation="4dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="16dp">
+            <ImageView android:id="@+id/ivAvatar" android:layout_width="62dp" android:layout_height="62dp" android:background="@drawable/bg_circle" android:contentDescription="Foto profil" android:padding="15dp" android:src="@drawable/ic_person"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                <TextView android:id="@+id/tvHalo" style="@style/PkTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Halo!" android:textSize="20sp"/>
+                <TextView android:id="@+id/tvSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Selamat datang di PerpusKu" android:textColor="@color/pk_subtext" android:textSize="13sp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+        <LinearLayout android:id="@+id/cardAdminBanner" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" android:background="@drawable/bg_card" android:elevation="2dp" android:orientation="vertical"
+            android:padding="16dp" android:visibility="gone">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <ImageView android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/ic_info" android:tint="@color/pk_blue"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+                    <TextView style="@style/PkTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Persetujuan Pending" android:textSize="16sp"/>
+                    <TextView android:id="@+id/tvAdminInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Memuat status peminjaman..." android:textColor="@color/pk_subtext" android:textSize="13sp"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kelola ›" android:textColor="@color/pk_blue" android:textSize="13sp" android:textStyle="bold"/>
+            </LinearLayout>
+        </LinearLayout>
+        <GridLayout android:id="@+id/gridStatAdmin" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" android:columnCount="2" android:visibility="gone">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp"
+                android:background="@drawable/bg_card" android:elevation="2dp" android:gravity="center" android:orientation="vertical" android:padding="14dp">
+                <ImageView android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_icon_circle" android:padding="8dp" android:src="@drawable/ic_book" android:contentDescription="Buku"/>
+                <TextView android:id="@+id/tvStatBuku" style="@style/PkTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="0" android:textSize="18sp"/>
+                <TextView style="@style/MenuLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Total Buku" android:textSize="12sp" android:textColor="@color/pk_subtext"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp"
+                android:background="@drawable/bg_card" android:elevation="2dp" android:gravity="center" android:orientation="vertical" android:padding="14dp">
+                <ImageView android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_icon_circle" android:padding="8dp" android:src="@drawable/ic_person" android:contentDescription="Anggota"/>
+                <TextView android:id="@+id/tvStatAnggota" style="@style/PkTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="0" android:textSize="18sp"/>
+                <TextView style="@style/MenuLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Total Anggota" android:textSize="12sp" android:textColor="@color/pk_subtext"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_card" android:elevation="2dp" android:gravity="center" android:orientation="vertical" android:padding="14dp">
+                <ImageView android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_icon_circle" android:padding="8dp" android:src="@drawable/ic_calendar" android:contentDescription="Peminjaman"/>
+                <TextView android:id="@+id/tvStatPinjam" style="@style/PkTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="0" android:textSize="18sp"/>
+                <TextView style="@style/MenuLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Peminjaman" android:textSize="12sp" android:textColor="@color/pk_subtext"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_card" android:elevation="2dp" android:gravity="center" android:orientation="vertical" android:padding="14dp">
+                <ImageView android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_icon_circle" android:padding="8dp" android:src="@drawable/ic_history" android:contentDescription="Pengembalian"/>
+                <TextView android:id="@+id/tvStatKembali" style="@style/PkTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="0" android:textSize="18sp"/>
+                <TextView style="@style/MenuLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Pengembalian" android:textSize="12sp" android:textColor="@color/pk_subtext"/>
+            </LinearLayout>
+        </GridLayout>
+        <TextView android:id="@+id/tvMenuUtamaLabel" style="@style/PkTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:layout_marginBottom="6dp" android:text="Menu Utama" android:textSize="17sp"/>
+        <GridLayout android:id="@+id/gridMenuAdmin" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:columnCount="2">
+            <LinearLayout android:id="@+id/cardKelolaBuku" style="@style/MenuCard">
+                <ImageView style="@style/MenuIcon" android:src="@drawable/ic_book"/>
+                <TextView style="@style/MenuLabel" android:text="Kelola Buku"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/cardKelolaAnggota" style="@style/MenuCard">
+                <ImageView style="@style/MenuIcon" android:src="@drawable/ic_person"/>
+                <TextView style="@style/MenuLabel" android:text="Kelola Anggota"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/cardPeminjamanAdmin" style="@style/MenuCard">
+                <ImageView style="@style/MenuIcon" android:src="@drawable/ic_calendar"/>
+                <TextView style="@style/MenuLabel" android:text="Peminjaman"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/cardPengembalian" style="@style/MenuCard">
+                <ImageView style="@style/MenuIcon" android:src="@drawable/ic_history"/>
+                <TextView style="@style/MenuLabel" android:text="Pengembalian"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/cardLaporan" style="@style/MenuCard">
+                <ImageView style="@style/MenuIcon" android:src="@drawable/ic_palette"/>
+                <TextView style="@style/MenuLabel" android:text="Laporan"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/cardPengaturan" style="@style/MenuCard">
+                <ImageView style="@style/MenuIcon" android:src="@drawable/ic_lock"/>
+                <TextView style="@style/MenuLabel" android:text="Pengaturan"/>
+            </LinearLayout>
+        </GridLayout>
+        <TextView android:id="@+id/etCari" style="@style/PkInput" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="2dp"
+            android:background="@drawable/bg_search" android:elevation="2dp" android:drawableStart="@drawable/ic_search" android:gravity="center_vertical" android:text="Cari buku..." android:textColor="@color/pk_hint"/>
+        <GridLayout android:id="@+id/gridUserMenu" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:columnCount="2">
+            <LinearLayout android:id="@+id/cardBuku" style="@style/MenuCard">
+                <ImageView style="@style/MenuIcon" android:src="@drawable/ic_book"/>
+                <TextView style="@style/MenuLabel" android:text="Daftar Buku"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/cardPinjam" style="@style/MenuCard">
+                <ImageView style="@style/MenuIcon" android:src="@drawable/ic_calendar"/>
+                <TextView android:id="@+id/tvCardPinjamLabel" style="@style/MenuLabel" android:text="Peminjaman"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/cardRiwayat" style="@style/MenuCard">
+                <ImageView style="@style/MenuIcon" android:src="@drawable/ic_history"/>
+                <TextView style="@style/MenuLabel" android:text="Riwayat"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/cardProfil" style="@style/MenuCard">
+                <ImageView style="@style/MenuIcon" android:src="@drawable/ic_person"/>
+                <TextView style="@style/MenuLabel" android:text="Profil"/>
+            </LinearLayout>
+        </GridLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="10dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView style="@style/PkTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Buku Terbaru" android:textSize="17sp"/>
+            <TextView android:id="@+id/tvLihatSemua" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="4dp" android:text="Lihat Semua ›" android:textColor="@color/pk_blue" android:textSize="13sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvKosongBuku" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="16dp" android:text="Belum ada buku" android:textColor="@color/pk_subtext" android:visibility="gone"/>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvBuku" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false"/>
+    </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include layout="@layout/view_bottom_nav"/>
+</LinearLayout>

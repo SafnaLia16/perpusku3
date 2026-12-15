@@ -1,0 +1,47 @@
+<resources>
+    <color name="pk_blue">#5B9BFF</color>
+    <color name="pk_blue_dark">#2B5FB8</color>
+    <color name="pk_green">#6FCF7A</color>
+    <color name="pk_red">#EF6B6B</color>
+    <color name="pk_gray">#9A9A9A</color>
+
+    <color name="pk_bg">#121212</color>
+    <color name="pk_surface">#1E1E1E</color>
+    <color name="pk_header">#1E1E1E</color>
+    <color name="pk_text">#ECECEC</color>
+    <color name="pk_subtext">#A3A3A3</color>
+    <color name="pk_hint">#7C7C7C</color>
+    <color name="pk_stroke">#3A3A3A</color>
+    <color name="pk_card_stroke">#2C2C2C</color>
+    <color name="pk_search_stroke">#333333</color>
+    <color name="pk_avatar_ring">#4A4A4A</color>
+    <color name="pk_welcome">#262626</color>
+    <color name="pk_icon_bg">#2A2A2A</color>
+    <color name="pk_chip_bg">#26354D</color>
+    <color name="pk_chip_green_bg">#1F3524</color>
+    <color name="pk_logout_bg">#3A2222</color>
+
+    <color name="pk_btn_start">#2F73E0</color>
+    <color name="pk_btn_end">#1D56B8</color>
+    <color name="pk_btn_disabled">#3C3C3C</color>
+
+    <color name="pk_hdr_blue_start">#1B3F80</color>
+    <color name="pk_hdr_blue_end">#2A5CB8</color>
+    <color name="pk_hdr_light_start">#1E1E1E</color>
+    <color name="pk_hdr_light_end">#232323</color>
+
+    <color name="pk_wave_bg">#121212</color>
+    <color name="pk_wave_1">#1A1A1A</color>
+    <color name="pk_wave_2">#161616</color>
+    <color name="pk_wave_3">#1C1C1C</color>
+    <color name="pk_wave_4">#242424</color>
+
+    <color name="st_green_bg">#1F3524</color>
+    <color name="st_green_fg">#6FCF7A</color>
+    <color name="st_blue_bg">#26354D</color>
+    <color name="st_blue_fg">#5B9BFF</color>
+    <color name="st_orange_bg">#3D3220</color>
+    <color name="st_orange_fg">#F0B45A</color>
+    <color name="st_red_bg">#3A2222</color>
+    <color name="st_red_fg">#EF6B6B</color>
+</resources>

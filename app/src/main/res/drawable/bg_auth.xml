@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="360dp" android:height="720dp" android:viewportWidth="360" android:viewportHeight="720">
+    <path android:fillColor="@color/pk_wave_bg" android:pathData="M0,0h360v720h-360z"/>
+    <path android:fillColor="@color/pk_wave_1" android:pathData="M0,0H360V80C300,140 230,50 150,100C90,138 50,200 0,170Z"/>
+    <path android:fillColor="@color/pk_wave_2" android:pathData="M0,0H250C200,60 120,40 70,90C40,120 20,140 0,130Z"/>
+    <path android:fillColor="@color/pk_wave_3" android:pathData="M0,720V620C70,580 150,650 230,620C290,598 330,550 360,530V720Z"/>
+    <path android:fillColor="@color/pk_wave_4" android:pathData="M120,720C170,670 250,690 300,640C330,610 345,590 360,580V720Z"/>
+</vector>
